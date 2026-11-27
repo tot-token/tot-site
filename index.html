@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOT Token (TOT) | Official Website</title>
+  <style>
+    :root {
+      --bg-dark: #090806;
+      --bg-card: #14110b;
+      --gold: #f5c242;
+      --gold-bright: #ffe07d;
+      --blue-lapis: #1e4ed8;
+      --text-main: #f7f3e8;
+      --text-muted: #c2b697;
+      --border-gold: rgba(245, 194, 66, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1e1709 0%, var(--bg-dark) 65%);
+      color: var(--text-main);
+      line-height: 1.7;
+      padding: 24px 16px 60px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      text-align: center;
+      background: linear-gradient(145deg, rgba(245, 194, 66, 0.12), rgba(20, 17, 11, 0.95));
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 36px 22px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(30, 78, 216, 0.22);
+      border: 1px solid rgba(96, 165, 250, 0.45);
+      color: #93c5fd;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 24px;
+      font-size: 1.05rem;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: 0.2s ease;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), #d99b16);
+      color: #110d05;
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.08);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--gold-bright);
+      border: 1px solid var(--border-gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(245, 194, 66, 0.1);
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 22px;
+    }
+
+    .card h2 {
+      color: var(--gold);
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+
+    .contract-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #0c0a07;
+      border: 1px dashed var(--border-gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .contract-address {
+      font-family: monospace;
+      font-size: 0.95rem;
+      color: var(--gold-bright);
+      word-break: break-all;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .stat-box {
+      background: #0f0c08;
+      border: 1px solid rgba(245, 194, 66, 0.22);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .steps {
+      padding-right: 20px;
+      color: var(--text-main);
+    }
+
+    .steps li {
+      margin-bottom: 10px;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+
+    .footer a {
+      color: var(--gold-bright);
+      text-decoration: none;
+    }
+
+    .copied-msg {
+      color: #4ade80;
+      font-size: 0.88rem;
+      margin-top: 8px;
+      min-height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="badge">BNB Smart Chain (BEP-20) • TOT</div>
+      <h1>TOT Token</h1>
+      <p class="subtitle">
+        عملة رقمية مستوحاة من التراث الفرعوني الذهبي، مبنية على شبكة BNB Smart Chain بشفافية وتوزيع يركز على السيولة والمجتمع.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-gold" href="#how-to-buy">طريقة الشراء</a>
+        <a class="btn btn-outline" href="#tokenomics">توزيع العملة</a>
+        <a class="btn btn-outline" href="https://x.com/TOTTokenn" target="_blank" rel="noopener noreferrer">حساب X (@TOTTokenn)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>عنوان العقد الذكي (Smart Contract)</h2>
+      <p style="color: var(--text-muted); margin-bottom: 12px;">
+        تأكد دائماً من مطابقة عنوان العقد الرسمي قبل أي عملية شراء أو إضافة للمحفظة:
+      </p>
+      <div class="contract-box">
+        <span id="contractAddress" class="contract-address">0x8261651413307c6d549f624DCd8A5767F264BE81</span>
+        <button class="btn btn-gold" onclick="copyContract()">نسخ العقد</button>
+      </div>
+      <div id="copiedMsg" class="copied-msg"></div>
+    </section>
+
+    <section id="tokenomics" class="card">
+      <h2>توزيع العملة (Tokenomics)</h2>
+      <div class="grid-3">
+        <div class="stat-box">
+          <div class="stat-value">10,000,000,000</div>
+          <div class="stat-label">إجمالي المعروض (TOT)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">99%</div>
+          <div class="stat-label">مطروح للتداول والسيولة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">1%</div>
+          <div class="stat-label">مخصص للمحفظة والتطوير</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-to-buy" class="card">
+      <h2>خطوات الشراء والتداول</h2>
+      <ol class="steps">
+        <li>افتح محفظتك على شبكة <strong>BNB Smart Chain</strong> وتأكد من توفر رصيد <strong>BNB</strong>.</li>
+        <li>ادخل على منصة التداول اللامركزية <strong>PancakeSwap</strong> من متصفح المحفظة.</li>
+        <li>الصق عنوان عقد عملة <strong>TOT</strong> الرسمي واختر الكمية المطلوبة.</li>
+        <li>راجع التفاصيل وأكد المعاملة في المحفظة.</li>
+      </ol>
+    </section>
+
+    <footer class="footer">
+      © 2026 TOT Token (tottoken.org) — <a href="https://x.com/TOTTokenn" target="_blank" rel="noopener noreferrer">@TOTTokenn</a>
+    </footer>
+  </div>
+
+  <script>
+    function copyContract() {
+      const address = document.getElementById("contractAddress").innerText.trim();
+      const msg = document.getElementById("copiedMsg");
+      navigator.clipboard.writeText(address).then(() => {
+        msg.style.color = "#4ade80";
+        msg.innerText = "تم نسخ عنوان العقد بنجاح!";
+      });
+    }
+  </script>
+</body>
+</html>
